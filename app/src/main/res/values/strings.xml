@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Mi Note</string>
+    <string name="auto_save_on_back_pressed">yes</string>
+
+<!--    teST 44 REAL 75-->
+    <string name="app_id">ca-app-pub-3940256099942544~3347511713</string>
+    <string name="banner_adunit">ca-app-pub-3940256099942544/6300978111</string>
+    <string name="interstitial_adunit">ca-app-pub-3940256099942544/1033173712</string>
+    <string name="rewarded_adunit">ca-app-pub-3940256099942544/5224354917</string>
+    <string name="rewarded_interstitial_adunit">ca-app-pub-3940256099942544/5354046379</string>
+
+    <!--
+        REAL AD UNITS
+        <string name="app_id">ca-app-pub-4838827495945575~3038735450</string>
+        <string name="banner_adunit">ca-app-pub-4838827495945575/8411563202</string>
+        <string name="interstitial_adunit">ca-app-pub-4838827495945575/1445332628</string>
+        <string name="rewarded_adunit">ca-app-pub-4838827495945575/4098366372</string>
+        <string name="rewarded_interstitial_adunit">ca-app-pub-4838827495945575/1675720039</string>
+
+        TEST AD UNITS
+        <string name="app_id">ca-app-pub-3940256099942544~3347511713</string>
+        <string name="banner_adunit">ca-app-pub-3940256099942544/6300978111</string>
+        <string name="interstitial_adunit">ca-app-pub-3940256099942544/1033173712</string>
+        <string name="rewarded_adunit">ca-app-pub-3940256099942544/5224354917</string>
+        <string name="rewarded_interstitial_adunit">ca-app-pub-3940256099942544/5354046379</string>
+
+    -->
+</resources>

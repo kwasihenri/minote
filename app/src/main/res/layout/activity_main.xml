@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/freegradient"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:text="CREATE A NEW NOTE"
+        android:visibility="gone"
+        android:padding="10dp"
+        android:background="@drawable/rounded_white"
+        android:id="@+id/nonotetext"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:gravity="center"
+        android:background="@color/status_bar_color"
+        android:text="ALL NOTES"
+        android:id="@+id/pgtitle"
+        android:padding="5dp"
+        android:textColor="#FFF"
+        android:textSize="30sp" />
+    <androidx.recyclerview.widget.RecyclerView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:id="@+id/notes_recyclerview"
+        android:layout_below="@id/pgtitle"
+        android:layout_above="@id/ext"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="2dp"
+        android:id="@+id/ext"
+        android:background="@drawable/rounded_white"
+        android:layout_alignParentBottom="true"/>
+
+
+
+
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/addnotefab"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_margin="20dp"
+        android:background="@color/white"
+        android:contentDescription="new note"
+        android:onClick="openAddNewNote"
+        android:src="@drawable/ic_baseline_add_box_24" />
+
+[
+
+</RelativeLayout>

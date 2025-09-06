@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/freegradient"
+    tools:context=".NoteEditor">
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="8dp"
+        android:id="@+id/titlebar"
+        android:background="@color/status_bar_color">
+
+        <ImageView
+            android:id="@+id/moveback_img"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_alignParentStart="true"
+            android:background="?attr/selectableItemBackground"
+            android:onClick="moveBack"
+            android:src="@drawable/ic_baseline_arrow_back_24" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_toEndOf="@id/moveback_img"
+            android:layout_toStartOf="@id/delete_imgbox"
+            android:gravity="center"
+            android:layout_centerVertical="true"
+            android:text="NOTE EDITOR"
+            android:id="@+id/pgtitle"
+            android:padding="0dp"
+            android:textColor="#FFF"
+            android:textSize="26sp" />
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:id="@+id/delete_imgbox"
+            android:background="@drawable/rounded_white">
+            <ImageView
+                android:id="@+id/delete_img"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:src="@drawable/ic_baseline_delete_24"
+                android:onClick="deleteNote"
+                android:background="?attr/selectableItemBackground"/>
+
+        </LinearLayout>
+
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/rounded_white"
+        android:layout_margin="5dp"
+        android:layout_below="@id/titlebar"
+        android:layout_alignParentBottom="true">
+
+        <EditText
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentTop="true"
+            android:singleLine="true"
+            android:background="#eee"
+            android:layout_marginHorizontal="8dp"
+            android:layout_marginTop="10dp"
+            android:padding="8dp"
+            android:textStyle="bold"
+            android:hint="Note Tile"
+            android:text="Untitled Note"
+            android:focusedByDefault="true"
+            android:inputType="textCapCharacters"
+            android:id="@+id/title_edittext"/>
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_below="@id/title_edittext"
+            android:layout_alignParentBottom="true"
+            android:paddingHorizontal="0dp"
+            android:paddingVertical="8dp"
+            android:layout_marginVertical="8dp"
+            android:layout_marginHorizontal="8dp"
+            android:background="#eee">
+            <EditText
+                android:id="@+id/body_edittext"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minLines="50"
+                android:gravity="top"
+                android:hint="write something..."
+                android:paddingHorizontal="8dp"
+                android:background="#eee"
+                android:paddingVertical="8dp" />
+
+        </ScrollView>
+
+
+
+
+
+
+    </RelativeLayout>
+
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/savenotefab"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginEnd="20dp"
+        android:layout_marginBottom="20dp"
+        android:background="@color/white"
+        android:contentDescription="new note"
+        android:onClick="saveNewNote"
+        android:src="@drawable/ic_baseline_tick_24" />
+
+
+
+</RelativeLayout>

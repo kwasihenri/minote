@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/freegradient"
+    tools:context=".NoteViewer">
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:gravity="center"
+        android:background="@color/status_bar_color"
+        android:text="NOTE VIEWER"
+        android:id="@+id/pgtitle"
+        android:padding="5dp"
+        android:textColor="#FFF"
+        android:textSize="30sp" />
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/rounded_white"
+        android:layout_margin="10dp"
+        android:layout_below="@id/pgtitle"
+        android:layout_alignParentBottom="true">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentTop="true"
+            android:maxLines="2"
+            android:scrollHorizontally="true"
+            android:background="#eee"
+            android:layout_marginHorizontal="10dp"
+            android:layout_marginTop="10dp"
+            android:paddingHorizontal="8dp"
+            android:paddingVertical="3dp"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:id="@+id/title_textview"
+            android:hint="note title here"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/title_textview"
+            android:singleLine="true"
+            android:background="#eee"
+            android:layout_marginHorizontal="10dp"
+            android:layout_marginTop="5dp"
+            android:paddingHorizontal="5dp"
+            android:id="@+id/info_textview"
+            android:textStyle="italic"
+            android:gravity="end"
+            android:text="created on june"/>
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_below="@id/info_textview"
+            android:layout_alignParentBottom="true"
+            android:background="#eee"
+            android:layout_margin="10dp">
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="top"
+                android:padding="8dp"
+                android:id="@+id/body_textview"
+                android:hint="note body here"/>
+
+        </ScrollView>
+
+
+
+
+
+
+    </RelativeLayout>
+
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/readnotfab"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginEnd="20dp"
+        android:layout_marginBottom="20dp"
+        android:background="@color/white"
+        android:contentDescription="read note"
+        android:enabled="false"
+        android:minWidth="48dp"
+        android:minHeight="48dp"
+        android:onClick="readNOteOut"
+        android:src="@drawable/ic_baseline_voice_over_24" />
+
+
+</RelativeLayout>
